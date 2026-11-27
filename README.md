@@ -6,9 +6,9 @@
 
 Entry for the [One Line to Your Younger Self](https://make.fun/bounty/u-boothlord-one-line-to-your-younger-self-22e97f76) bounty on make.fun — one line, in English, that I would send back to my younger self if a single line were all I got.
 
-## The line (91 characters)
+## The line (83 characters)
 
-> The shortcut you're about to take costs three years — take the long road; it ends with her.
+> Forgive your father now — one day you'll want to, and he won't be there to hear it.
 
 ## How it works
 

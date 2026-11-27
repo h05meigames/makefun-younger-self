@@ -1,23 +1,19 @@
 // One Line to Your Younger Self — u-boothlord-one-line-to-your-younger-self-22e97f76
 //
-// DRAFT v1 (rejected — kept here to show the flaw):
-//   "Don't worry so much — everything works out in the end, trust the process and keep going."
-// FLAW: a generic platitude. Anyone could write it to anyone. No detail only
-// an older self would know, no turn, no punchline — it evaporates on first read.
+// ROUND 1 (submitted 26 Nov, commit 4165318):
+//   "The shortcut you're about to take costs three years — take the long road; it ends with her."
+//   A warning about a decision: the road not taken, priced in years, punchline in romance.
 //
-// REVISION v2 (superseded): the line named the mistake and priced it in
-// years, but hedged with "will cost" and padded with "instead" —
-// an older self who already lived it wouldn't hedge.
-//
-// REVISION v3 (final): present tense, no filler. "costs" (not "will cost")
-// because the older self has already paid it; "instead" dropped because
-// "take the long road" already is the alternative. One breath, one turn,
-// punchline at the very end.
+// ROUND 2 REVISION (27 Nov): a totally different angle — not a decision or a
+// road, but a person and a debt that can't be repaid late. Forgiveness, not
+// warning; the clock is a life, not three years; the punchline is absence,
+// not arrival. Present tense, no hedge: the older self already knows the
+// chance runs out.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "The shortcut you're about to take costs three years \u2014 take the long road; it ends with her.";
+  "Forgive your father now — one day you'll want to, and he won't be there to hear it.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
